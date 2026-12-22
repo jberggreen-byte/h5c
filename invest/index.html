@@ -123,6 +123,29 @@
 
 
 <script nonce="">document.documentElement.classList.remove('no-js');</script>
+    <style>
+        /* Keep the business-plan cover fully visible at its natural page proportions. */
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper {
+            min-height: 0 !important;
+            align-self: flex-start !important;
+            height: auto !important;
+        }
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .bk-image,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__figure,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link {
+            height: auto !important;
+        }
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image {
+            position: static !important;
+            object-fit: contain !important;
+            width: 100% !important;
+            height: auto !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+        }
+    </style>
     </head>
 
     <body class="" >
