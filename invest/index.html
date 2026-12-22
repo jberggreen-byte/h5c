@@ -124,16 +124,52 @@
 
 <script nonce="">document.documentElement.classList.remove('no-js');</script>
     <style>
-        /* Keep the business-plan cover fully visible at its natural page proportions. */
+        /* Keep the business-plan cover fully visible, a bit smaller, and slightly tilted like a printed page. */
+        .row--layout-image-text-5d,
+        .row--layout-image-text-5d .row__container,
+        .row--layout-image-text-5d .contentgroup,
+        .row--layout-image-text-5d .contentgroup__content,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .bk-image,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__figure {
+            overflow: visible !important;
+        }
         .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper {
             min-height: 0 !important;
-            align-self: flex-start !important;
+            align-self: center !important;
             height: auto !important;
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            padding: 1.75rem 1.5rem 2.25rem !important;
         }
         .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .bk-image,
-        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__figure,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__figure {
+            height: auto !important;
+            width: 100% !important;
+            display: flex !important;
+            justify-content: center !important;
+        }
         .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link {
             height: auto !important;
+            display: block !important;
+            width: 74% !important;
+            max-width: 74% !important;
+            margin: 0 auto !important;
+            overflow: visible !important;
+            transform: rotate(-3.5deg);
+            transform-origin: center center;
+            box-shadow:
+                0 14px 28px rgba(40, 32, 18, 0.18),
+                0 4px 10px rgba(40, 32, 18, 0.10);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link:hover,
+        .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link:focus-visible {
+            transform: rotate(-1.5deg) translateY(-4px);
+            box-shadow:
+                0 20px 36px rgba(40, 32, 18, 0.22),
+                0 6px 14px rgba(40, 32, 18, 0.12);
         }
         .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image {
             position: static !important;
@@ -144,6 +180,22 @@
             left: auto !important;
             right: auto !important;
             bottom: auto !important;
+            display: block !important;
+            overflow: visible !important;
+        }
+        @media only screen and (max-width: 900px) {
+            .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper {
+                padding: 1.25rem 1.25rem 1.75rem !important;
+            }
+            .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link {
+                width: 82% !important;
+                max-width: 82% !important;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .row--layout-image-text-5d .contentgroup--inline .contentgroup__image-wrapper .imagewidget__image-link {
+                transition: none;
+            }
         }
     </style>
     </head>
@@ -380,9 +432,9 @@
 
         <figure class="figure imagewidget__figure" itemscope itemtype="https://schema.org/ImageObject">
 
-                                <a href="../assets/files/h5c/Forretningsplan-2026-v28-forside.png" target="_self"  rel="nofollow"  title="" class="image-link  imagewidget__image-link   width--original    js-pswp-image-trigger" aria-label="Forhåndsvisning af billede" itemprop="url">
+                                <a href="../assets/files/h5c/Forretningsplan-2026-v28.pdf" target="_blank" title="" class="image-link  imagewidget__image-link   width--original" aria-label="Se forretningsplan" itemprop="url">
 
-                                <img class="image  imagewidget__image  js-pswp-image" src="../assets/files/h5c/Forretningsplan-2026-v28-forside.png" alt="" data-path="../assets/files/h5c/Forretningsplan-2026-v28-forside.png" title="" data-filename="Forretningsplan-2026-v28-forside.png" data-filesize="217873" data-imagesize="992 x 1390" width= "auto" itemprop="contentURL">
+                                <img class="image  imagewidget__image" src="../assets/files/h5c/Forretningsplan-2026-v28-forside.png" alt="Forside af High 5 Classics forretningsplan 2026" data-path="../assets/files/h5c/Forretningsplan-2026-v28-forside.png" title="" data-filename="Forretningsplan-2026-v28-forside.png" data-filesize="217873" data-imagesize="992 x 1390" width= "auto" itemprop="contentURL">
             </a>
         
         
